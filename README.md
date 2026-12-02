@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ChinmayNadugeri/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/ChinmayNadugeri/LeetCode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/ChinmayNadugeri/LeetCode/tree/master/0231-power-of-two) |
+| [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ChinmayNadugeri/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Binary Search
 |  |
 | ------- |
